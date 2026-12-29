@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TextEdit++ Support</title>
+<meta name="description" content="Help with TextEdit++, a text and code editor for the Mac: files, versions, C and C++, web pages, LaTeX, terminal and shortcuts.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="bar"><img src="img/icon.png" alt=""><strong>TextEdit++</strong></div>
+<nav class="tabs" aria-label="Pages"><a href="./" aria-current="page">Support</a><a href="privacy.html">Privacy policy</a></nav>
+</header>
+<main>
+<div class="row"><div class="no"></div><div class="body"><h1>Support</h1>
+<p>Something not working, or a question this page doesn’t answer? Write to Allan Barcelos, who makes the app, in English or Portuguese:</p>
+<p class="mail"><a href="mailto:support@barcelos.dev">support@barcelos.dev</a></p>
+<p>The app also has its own help, in the Help menu.</p><ul class="index"><li><a href="#requirements">What you need</a></li><li><a href="#files">Files, tabs and unsaved text</a></li><li><a href="#versions">Getting an earlier version back</a></li><li><a href="#cpp">C and C++</a></li><li><a href="#html">Web pages</a></li><li><a href="#latex">LaTeX</a></li><li><a href="#terminal">Terminal</a></li><li><a href="#shortcuts">Keyboard shortcuts</a></li><li><a href="#purchase">Purchase and refunds</a></li><li><a href="#report">Reporting a problem</a></li></ul></div></div>
+<section class="row" id="requirements">
+<div class="no" aria-hidden="true">1</div>
+<div class="body">
+<h2>What you need</h2>
+<p>A Mac with Apple silicon and macOS 13 or newer. The built-in C and C++ compiler needs macOS 15 or newer; everything else works on 13 and 14 too.</p>
+<p>The app speaks English, French, German, Portuguese and Spanish, and follows the language of your Mac.</p>
+</div>
+</section>
+<section class="row" id="files">
+<div class="no" aria-hidden="true">2</div>
+<div class="body">
+<h2>Files, tabs and unsaved text</h2>
+<p>You can quit at any time without being asked to save. Unsaved tabs come back the next time you open the app, with the text you had typed. If you prefer a clean start, turn off <b>Remember current session for next launch</b> in Settings, under Backup &amp; Session.</p>
+<h3>A file I had open is gone from the disk</h3>
+<p>Its tab stays open and shows a notice. Save it to write the file again, or wait: the tab updates by itself if the file comes back, for example when an external disk is connected.</p>
+<h3>The text shows strange characters</h3>
+<p>The file was probably read with the wrong encoding. Choose the right one in the Encoding menu. Reading it again with another encoding doesn’t change the file; converting it does, the next time you save.</p>
+<h3>The app asks for access to a folder</h3>
+<p>macOS only lets App Store apps reach the files and folders you choose. When a command needs a whole folder, such as searching in it or reading its git history, the app asks once and remembers your answer.</p>
+</div>
+</section>
+<section class="row" id="versions">
+<div class="no" aria-hidden="true">3</div>
+<div class="body">
+<h2>Getting an earlier version back</h2>
+<p>The app keeps a version of a file each time you save it and when the app closes. There is nothing to set up. Open the Versions panel from the View menu, choose a version, and use <b>Restore</b> to put it in the editor or <b>Open Copy</b> to see it in a new tab. Restoring can be undone, and your file only changes when you save.</p>
+<p>If the file belongs to a git repository, the panel shows its commits instead. The app never commits unless you ask.</p>
+<p>By default the app keeps up to 200 versions per file and 500 MB in total. Both limits are in Settings, under Backup &amp; Session.</p>
+</div>
+</section>
+<section class="row" id="cpp">
+<div class="no" aria-hidden="true">4</div>
+<div class="body">
+<h2>C and C++</h2>
+<p>Open a <code>.c</code> or <code>.cpp</code> file and press <kbd>F6</kbd>. The compiler comes with the app, so there is nothing to install. The program runs in the terminal, where you can type its input.</p>
+<figure><img src="img/cpp.png" width="1500" height="972" alt="A C++ file with the buttons Build and Run, Build, Clean Build and Terminal above it, and the output of the program in the terminal below."><figcaption>The bar above the text shows the commands for the kind of file you are editing.</figcaption></figure>
+<h3>The first build is slow</h3>
+<p>The first time, the compiler has to prepare the C++ standard library. That takes several seconds. Later builds of small programs take about a second or less.</p>
+<h3>My program has several files</h3>
+<p>Files in the same folder that don’t have their own <code>main</code> are built together. To build only the file in front, turn off <b>Include the Other Files of the Folder</b> in the Run menu, under Build Options. Extra options, such as <code>-std=c++17</code>, go in the same place.</p>
+<h3>Where the result goes</h3>
+<p>In a folder called <code>build</code>, next to your file. In the App Store version it is a library that only the app can run, because macOS doesn’t let App Store apps start programs they have just created.</p>
+</div>
+</section>
+<section class="row" id="html">
+<div class="no" aria-hidden="true">5</div>
+<div class="body">
+<h2>Web pages</h2>
+<p><kbd>⇧⌘V</kbd> opens a preview that follows what you type, before you save. <kbd>F9</kbd> starts a small web server for the folder and <kbd>⇧F9</kbd> opens the page in your browser, which loads again whenever a file changes.</p>
+<figure><img src="img/html.png" width="1500" height="972" alt="An HTML file on the left and the page it makes, a price list of a bakery, on the right."><figcaption>The preview uses the style sheets and pictures next to the page.</figcaption></figure>
+<p>Only your own Mac can reach the server. It serves files as they are: it doesn’t run PHP or other server-side code. It stops when you stop it or quit the app.</p>
+</div>
+</section>
+<section class="row" id="latex">
+<div class="no" aria-hidden="true">6</div>
+<div class="body">
+<h2>LaTeX</h2>
+<p><kbd>⇧⌘V</kbd> typesets the document when you pause and shows the pages. Errors appear below them; click one to go to its line. <b>Export PDF</b> saves the result.</p>
+<figure><img src="img/latex.png" width="1500" height="972" alt="A LaTeX file with equations on the left and the typeset page on the right."></figure>
+<h3>A package is missing</h3>
+<p>The common packages come with the app. When a document asks for another one, the app downloads it, so you need a connection that time. After that it works offline.</p>
+</div>
+</section>
+<section class="row" id="terminal">
+<div class="no" aria-hidden="true">7</div>
+<div class="body">
+<h2>Terminal</h2>
+<p><kbd>⌃`</kbd> opens a terminal in the folder of your file, and you can have several. Every terminal ends when its window closes or the app quits, along with what it was running.</p>
+<h3>“Operation not permitted” or “command not found”</h3>
+<p>In the App Store version, macOS applies the limits of the app to its terminal. It only sees the folders you allowed, and it can’t start programs installed with Homebrew or the <code>git</code> and <code>clang</code> that come with Xcode. For those, use the Terminal app of your Mac.</p>
+</div>
+</section>
+<section class="row" id="shortcuts">
+<div class="no" aria-hidden="true">8</div>
+<div class="body">
+<h2>Keyboard shortcuts</h2>
+<p>These are the ones people use most. You can change any of them, and find the rest, in <b>Shortcut Mapper</b>. On some keyboards you need to hold <kbd>fn</kbd> for the F keys.</p>
+<div class="keys"><table><thead><tr><th colspan="2">Files and tabs</th></tr></thead><tbody><tr><td>New</td><td><kbd>⌘N</kbd></td></tr><tr><td>Open</td><td><kbd>⌘O</kbd></td></tr><tr><td>Open a folder</td><td><kbd>⇧⌘O</kbd></td></tr><tr><td>Save all</td><td><kbd>⌥⌘S</kbd></td></tr><tr><td>Reopen the last closed file</td><td><kbd>⇧⌘T</kbd></td></tr><tr><td>Next and previous tab</td><td><kbd>⌃⇟</kbd> <kbd>⌃⇞</kbd></td></tr><tr><td>Go to tab 1–9</td><td><kbd>⌘1 – ⌘9</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Editing</th></tr></thead><tbody><tr><td>Add the next occurrence to the selection</td><td><kbd>⌃⌘D</kbd></td></tr><tr><td>Select all occurrences</td><td><kbd>⌃⌘L</kbd></td></tr><tr><td>Duplicate the line</td><td><kbd>⌘D</kbd></td></tr><tr><td>Delete the line</td><td><kbd>⇧⌘K</kbd></td></tr><tr><td>Move the line</td><td><kbd>⌃⇧⌘↑</kbd> <kbd>⌃⇧⌘↓</kbd></td></tr><tr><td>Comment lines in or out</td><td><kbd>⌘/</kbd></td></tr><tr><td>Column editor</td><td><kbd>⌃⌥C</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Searching</th></tr></thead><tbody><tr><td>Find</td><td><kbd>⌘F</kbd></td></tr><tr><td>Replace</td><td><kbd>⌥⌘F</kbd></td></tr><tr><td>Find in files</td><td><kbd>⇧⌘F</kbd></td></tr><tr><td>Next and previous result</td><td><kbd>F4</kbd> <kbd>⇧F4</kbd></td></tr><tr><td>Go to line</td><td><kbd>⌃G</kbd></td></tr><tr><td>Matching brace</td><td><kbd>⌘B</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Building and viewing</th></tr></thead><tbody><tr><td>Build and run</td><td><kbd>F6</kbd></td></tr><tr><td>Build only</td><td><kbd>⇧F6</kbd></td></tr><tr><td>Preview</td><td><kbd>⇧⌘V</kbd></td></tr><tr><td>Start or stop the local server</td><td><kbd>F9</kbd></td></tr><tr><td>Open the page in the browser</td><td><kbd>⇧F9</kbd></td></tr><tr><td>Terminal</td><td><kbd>⌃`</kbd></td></tr><tr><td>Distraction-free mode</td><td><kbd>F12</kbd></td></tr></tbody></table></div>
+</div>
+</section>
+<section class="row" id="purchase">
+<div class="no" aria-hidden="true">9</div>
+<div class="body">
+<h2>Purchase and refunds</h2>
+<p>Apple handles the payment, and only Apple can refund it. Ask at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. To install the app on another Mac, sign in to the App Store with the same Apple account and look under your purchases.</p>
+</div>
+</section>
+<section class="row" id="report">
+<div class="no" aria-hidden="true">10</div>
+<div class="body">
+<h2>Reporting a problem</h2>
+<p>Write to <a href="mailto:support@barcelos.dev">support@barcelos.dev</a> and include:</p>
+<ul>
+<li>the version of the app, from <b>About TextEdit++</b>;</li>
+<li>the version of macOS;</li>
+<li>what you did, what you expected and what happened;</li>
+<li>a screenshot, if it helps.</li>
+</ul>
+<p>Please don’t send confidential files. If the problem depends on a file, try to make a small example that shows it. The <a href="privacy.html">privacy policy</a> says what happens to your message.</p>
+</div>
+</section>
+</main>
+<footer>
+<p>TextEdit++ is made and sold by Allan Barcelos, <a href="https://barcelos.dev">Barcelos.Dev</a>.</p>
+<p><a href="mailto:support@barcelos.dev">support@barcelos.dev</a></p>
+<p>Mac, macOS, Xcode and App Store are trademarks of Apple Inc. TextEdit++ is not made or endorsed by Apple.</p>
+</footer>
+</body>
+</html>
