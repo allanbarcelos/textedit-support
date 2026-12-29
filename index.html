@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TextEdit++ Support</title>
-<meta name="description" content="Help with TextEdit++, a text and code editor for the Mac: files, versions, C and C++, web pages, LaTeX, terminal and shortcuts.">
+<meta name="description" content="Help with TextEdit++, a text and code editor for the Mac: files, versions, C and C++, web pages, LaTeX, AI, terminal and shortcuts.">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -17,7 +17,7 @@
 <div class="row"><div class="no"></div><div class="body"><h1>Support</h1>
 <p>Something not working, or a question this page doesn’t answer? Write to Allan Barcelos, who makes the app, in English or Portuguese:</p>
 <p class="mail"><a href="mailto:support@barcelos.dev">support@barcelos.dev</a></p>
-<p>The app also has its own help, in the Help menu.</p><ul class="index"><li><a href="#requirements">What you need</a></li><li><a href="#files">Files, tabs and unsaved text</a></li><li><a href="#versions">Getting an earlier version back</a></li><li><a href="#cpp">C and C++</a></li><li><a href="#html">Web pages</a></li><li><a href="#latex">LaTeX</a></li><li><a href="#terminal">Terminal</a></li><li><a href="#shortcuts">Keyboard shortcuts</a></li><li><a href="#purchase">Purchase and refunds</a></li><li><a href="#report">Reporting a problem</a></li></ul></div></div>
+<p>The app also has its own help, in the Help menu.</p><ul class="index"><li><a href="#requirements">What you need</a></li><li><a href="#files">Files, tabs and unsaved text</a></li><li><a href="#versions">Getting an earlier version back</a></li><li><a href="#cpp">C and C++</a></li><li><a href="#html">Web pages</a></li><li><a href="#markdown">Markdown</a></li><li><a href="#latex">LaTeX</a></li><li><a href="#ai">AI</a></li><li><a href="#terminal">Terminal</a></li><li><a href="#shortcuts">Keyboard shortcuts</a></li><li><a href="#purchase">Purchase and refunds</a></li><li><a href="#report">Reporting a problem</a></li></ul></div></div>
 <section class="row" id="requirements">
 <div class="no" aria-hidden="true">1</div>
 <div class="body">
@@ -71,8 +71,16 @@
 <p>Only your own Mac can reach the server. It serves files as they are: it doesn’t run PHP or other server-side code. It stops when you stop it or quit the app.</p>
 </div>
 </section>
-<section class="row" id="latex">
+<section class="row" id="markdown">
 <div class="no" aria-hidden="true">6</div>
+<div class="body">
+<h2>Markdown</h2>
+<p><kbd>⇧⌘V</kbd> shows the formatted document while you type, with its tables, task lists and pictures. Links to other files of the folder open them in the editor. For safety, scripts in the document don’t run.</p>
+<p>The same shortcut, or <b>Hide Preview</b> in the bar above the text, hides the preview of any kind of file.</p>
+</div>
+</section>
+<section class="row" id="latex">
+<div class="no" aria-hidden="true">7</div>
 <div class="body">
 <h2>LaTeX</h2>
 <p><kbd>⇧⌘V</kbd> typesets the document when you pause and shows the pages. Errors appear below them; click one to go to its line. <b>Export PDF</b> saves the result.</p>
@@ -81,8 +89,31 @@
 <p>The common packages come with the app. When a document asks for another one, the app downloads it, so you need a connection that time. After that it works offline.</p>
 </div>
 </section>
+<section class="row" id="ai">
+<div class="no" aria-hidden="true">8</div>
+<div class="body">
+<h2>AI</h2>
+<p>The app can ask an AI service to improve, correct or write text and code. It works with Claude, OpenAI, DeepSeek, Gemini, Mistral and Grok, using your own account there. The service may charge you for it; the app adds nothing to the price.</p>
+<h3>Setting it up</h3>
+<p>Create a key on the site of the service. In Settings, under AI, paste it and choose <b>Connect</b>. The first service you connect becomes the default one, and you can change that at any time.</p>
+<h3>Asking</h3>
+<p>Start a line with <code>@ai</code>, say what you want and press Return:</p>
+<ul>
+<li><code>@ai improve my text</code></li>
+<li><code>// @ai create a function that adds two numbers</code></li>
+</ul>
+<p>The request leaves the text when you send it. For one with several lines, break them with <kbd>⌘↩</kbd>.</p>
+<p>You can also select some text and press <kbd>⌘I</kbd>, or use the AI submenu of the right-click menu. New text goes where the request was. Changes to existing text are shown first, and go in only when you choose <b>Apply</b>. Undo takes them back.</p>
+<h3>Checking what you asked</h3>
+<p>The AI panel keeps your last 100 requests, with the answers and whether you applied them. <b>Ask Again</b> brings one back to the field, and the trash button clears the list.</p>
+<h3>The service refuses the request</h3>
+<p>The panel shows its explanation. The usual causes are a key that was typed wrong or removed, and an account without credit: a subscription to a chat service often doesn’t include the use of keys. If a model isn’t available, press <b>Check</b> in Settings to list the ones of your account.</p>
+<h3>What is sent</h3>
+<p>Your request and the selection or, without a selection, the whole document. Nothing is sent unless you ask. The <a href="privacy.html#ai">privacy policy</a> has the details.</p>
+</div>
+</section>
 <section class="row" id="terminal">
-<div class="no" aria-hidden="true">7</div>
+<div class="no" aria-hidden="true">9</div>
 <div class="body">
 <h2>Terminal</h2>
 <p><kbd>⌃`</kbd> opens a terminal in the folder of your file, and you can have several. Every terminal ends when its window closes or the app quits, along with what it was running.</p>
@@ -91,22 +122,22 @@
 </div>
 </section>
 <section class="row" id="shortcuts">
-<div class="no" aria-hidden="true">8</div>
+<div class="no" aria-hidden="true">10</div>
 <div class="body">
 <h2>Keyboard shortcuts</h2>
 <p>These are the ones people use most. You can change any of them, and find the rest, in <b>Shortcut Mapper</b>. On some keyboards you need to hold <kbd>fn</kbd> for the F keys.</p>
-<div class="keys"><table><thead><tr><th colspan="2">Files and tabs</th></tr></thead><tbody><tr><td>New</td><td><kbd>⌘N</kbd></td></tr><tr><td>Open</td><td><kbd>⌘O</kbd></td></tr><tr><td>Open a folder</td><td><kbd>⇧⌘O</kbd></td></tr><tr><td>Save all</td><td><kbd>⌥⌘S</kbd></td></tr><tr><td>Reopen the last closed file</td><td><kbd>⇧⌘T</kbd></td></tr><tr><td>Next and previous tab</td><td><kbd>⌃⇟</kbd> <kbd>⌃⇞</kbd></td></tr><tr><td>Go to tab 1–9</td><td><kbd>⌘1 – ⌘9</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Editing</th></tr></thead><tbody><tr><td>Add the next occurrence to the selection</td><td><kbd>⌃⌘D</kbd></td></tr><tr><td>Select all occurrences</td><td><kbd>⌃⌘L</kbd></td></tr><tr><td>Duplicate the line</td><td><kbd>⌘D</kbd></td></tr><tr><td>Delete the line</td><td><kbd>⇧⌘K</kbd></td></tr><tr><td>Move the line</td><td><kbd>⌃⇧⌘↑</kbd> <kbd>⌃⇧⌘↓</kbd></td></tr><tr><td>Comment lines in or out</td><td><kbd>⌘/</kbd></td></tr><tr><td>Column editor</td><td><kbd>⌃⌥C</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Searching</th></tr></thead><tbody><tr><td>Find</td><td><kbd>⌘F</kbd></td></tr><tr><td>Replace</td><td><kbd>⌥⌘F</kbd></td></tr><tr><td>Find in files</td><td><kbd>⇧⌘F</kbd></td></tr><tr><td>Next and previous result</td><td><kbd>F4</kbd> <kbd>⇧F4</kbd></td></tr><tr><td>Go to line</td><td><kbd>⌃G</kbd></td></tr><tr><td>Matching brace</td><td><kbd>⌘B</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Building and viewing</th></tr></thead><tbody><tr><td>Build and run</td><td><kbd>F6</kbd></td></tr><tr><td>Build only</td><td><kbd>⇧F6</kbd></td></tr><tr><td>Preview</td><td><kbd>⇧⌘V</kbd></td></tr><tr><td>Start or stop the local server</td><td><kbd>F9</kbd></td></tr><tr><td>Open the page in the browser</td><td><kbd>⇧F9</kbd></td></tr><tr><td>Terminal</td><td><kbd>⌃`</kbd></td></tr><tr><td>Distraction-free mode</td><td><kbd>F12</kbd></td></tr></tbody></table></div>
+<div class="keys"><table><thead><tr><th colspan="2">Files and tabs</th></tr></thead><tbody><tr><td>New</td><td><kbd>⌘N</kbd></td></tr><tr><td>Open</td><td><kbd>⌘O</kbd></td></tr><tr><td>Open a folder</td><td><kbd>⇧⌘O</kbd></td></tr><tr><td>Save all</td><td><kbd>⌥⌘S</kbd></td></tr><tr><td>Reopen the last closed file</td><td><kbd>⇧⌘T</kbd></td></tr><tr><td>Next and previous tab</td><td><kbd>⌃⇟</kbd> <kbd>⌃⇞</kbd></td></tr><tr><td>Go to tab 1–9</td><td><kbd>⌘1 – ⌘9</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Editing</th></tr></thead><tbody><tr><td>Add the next occurrence to the selection</td><td><kbd>⌃⌘D</kbd></td></tr><tr><td>Select all occurrences</td><td><kbd>⌃⌘L</kbd></td></tr><tr><td>Duplicate the line</td><td><kbd>⌘D</kbd></td></tr><tr><td>Delete the line</td><td><kbd>⇧⌘K</kbd></td></tr><tr><td>Move the line</td><td><kbd>⌃⇧⌘↑</kbd> <kbd>⌃⇧⌘↓</kbd></td></tr><tr><td>Comment lines in or out</td><td><kbd>⌘/</kbd></td></tr><tr><td>Reindent by the code</td><td><kbd>⌃I</kbd></td></tr><tr><td>Ask AI</td><td><kbd>⌘I</kbd></td></tr><tr><td>Column editor</td><td><kbd>⌃⌥C</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Searching</th></tr></thead><tbody><tr><td>Find</td><td><kbd>⌘F</kbd></td></tr><tr><td>Replace</td><td><kbd>⌥⌘F</kbd></td></tr><tr><td>Find in files</td><td><kbd>⇧⌘F</kbd></td></tr><tr><td>Next and previous result</td><td><kbd>F4</kbd> <kbd>⇧F4</kbd></td></tr><tr><td>Go to line</td><td><kbd>⌃G</kbd></td></tr><tr><td>Matching brace</td><td><kbd>⌘B</kbd></td></tr></tbody></table><table><thead><tr><th colspan="2">Building and viewing</th></tr></thead><tbody><tr><td>Build and run</td><td><kbd>F6</kbd></td></tr><tr><td>Build only</td><td><kbd>⇧F6</kbd></td></tr><tr><td>Preview</td><td><kbd>⇧⌘V</kbd></td></tr><tr><td>Start or stop the local server</td><td><kbd>F9</kbd></td></tr><tr><td>Open the page in the browser</td><td><kbd>⇧F9</kbd></td></tr><tr><td>Terminal</td><td><kbd>⌃`</kbd></td></tr><tr><td>Distraction-free mode</td><td><kbd>F12</kbd></td></tr></tbody></table></div>
 </div>
 </section>
 <section class="row" id="purchase">
-<div class="no" aria-hidden="true">9</div>
+<div class="no" aria-hidden="true">11</div>
 <div class="body">
 <h2>Purchase and refunds</h2>
 <p>Apple handles the payment, and only Apple can refund it. Ask at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. To install the app on another Mac, sign in to the App Store with the same Apple account and look under your purchases.</p>
 </div>
 </section>
 <section class="row" id="report">
-<div class="no" aria-hidden="true">10</div>
+<div class="no" aria-hidden="true">12</div>
 <div class="body">
 <h2>Reporting a problem</h2>
 <p>Write to <a href="mailto:support@barcelos.dev">support@barcelos.dev</a> and include:</p>
